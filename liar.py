@@ -16,6 +16,9 @@ def conservative(die, history, legal_moves):
 
 legal_moves = [1,2,3,4,5,6,7,8,9,10,11,12,13]
 
+def legalize(legal_moves,history):
+    return legal_moves[legal_moves.index(history[-1])+1:]
+
 def find_move(rank):
     quant = ((rank - 1)//6) + 1
     face = ((rank - 1)%6) + 1
@@ -29,7 +32,7 @@ def game():
     diceA = random.randint(1,6)
     print(f"A rolled: {diceA}")
     diceB = random.randint(1,6)
-    print(f"B rolled: {diceA}")
+    print(f"B rolled: {diceB}")
     history = [0]
 
     bid = 0
@@ -75,7 +78,7 @@ def game():
                     break
 
             p_move = find_move(history[-1])
-            print(f"A bids that there are at least {p_move[0]} {p_move[1]}s on the table")
+            print(f"B bids that there are at least {p_move[0]} {p_move[1]}s on the table")
             turn = "A"
 
     return winner
