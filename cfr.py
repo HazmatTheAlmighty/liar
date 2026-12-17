@@ -23,5 +23,25 @@ def get_strategy(node):
     else:
         return [1.0 / len(node["actions"])] * len(node["actions"])
 
-test_node = {"regret_sum": [3, -1, 1], "strategy_sum": [0.0, 0.0, 0.0], "actions": [11, 12, 13]}
-print(get_strategy(test_node))
+def payoff(dice, history):
+    bid = history[-2]
+    q, f = find_move(bid)
+    count = (dice[0] == f) + (dice[1] == f)
+    return +1 if count >= q else -1
+
+
+LIAR = 13
+
+tests = [
+    # (dice,    history,           expected)
+    ((3, 5),    (5, LIAR),         1),   # one 5: true
+    ((3, 4),    (5, LIAR),        -1),   # one 5: no 5s
+    ((5, 5),    (11, LIAR),        1),   # two 5s: both are 5s
+    ((5, 2),    (2, 11, LIAR),    -1),   # two 5s: only one 5
+    ((4, 4),    (9, LIAR),        -1),   # two 3s: fours don't count
+]
+
+for dice, history, expected in tests:
+    result = payoff(dice, history)
+    status = "PASS" if result == expected else "FAIL"
+    print(f"{status}: dice={dice} history={history} expected {expected}, got {result}")
