@@ -9,7 +9,7 @@ def find_move(rank):
     return (quant, face)
 
 def get_legal(history):
-    ALL_BIDS = [1,2,3,4,5,6,7,8,9,10,11,12,13]
+    ALL_BIDS = [1,2,3,4,5,6,7,8,9,10,11,12]
     last = history[-1] if history else 0
     legal = [b for b in ALL_BIDS if b > last]
     if last > 0:          
@@ -24,7 +24,7 @@ def game(strat1, strat2):
     bid = 0
     turn = "A"
 
-    history = ()
+    history = []
 
     while(True):
         legal = get_legal(history)
