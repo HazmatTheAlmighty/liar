@@ -1,0 +1,102 @@
+Iter 10 | 0.0 min | value(A) = +0.045 | max Δ = nan
+Iter 10 | 0.0 min | value(A) = +0.045 | max Δ = nan
+Iter 10 | 0.0 min | value(A) = +0.045 | max Δ = nan
+  A opens w/1: one 5 0.32, one 4 0.32, one 3 0.16
+  A opens w/6: one 6 0.84, one 2 0.10, one 3 0.05
+  B 2 vs one 6: two 2s 0.27, two 1s 0.23, LIAR 0.20
+  B 5 vs one 5: two 5s 0.84, two 1s 0.07, one 6 0.03
+Iter 20 | 0.1 min | value(A) = -0.018 | max Δ = 0.875
+  A opens w/1: one 1 0.38, one 4 0.19, one 5 0.16
+  A opens w/6: one 6 0.91, one 2 0.06, one 3 0.03
+  B 2 vs one 6: two 2s 0.30, LIAR 0.24, two 1s 0.22
+  B 5 vs one 5: two 5s 0.92, two 1s 0.03, one 6 0.01
+Iter 30 | 0.1 min | value(A) = -0.052 | max Δ = 0.856
+  A opens w/1: one 1 0.41, one 3 0.21, one 4 0.13
+  A opens w/6: one 6 0.75, one 2 0.22, one 3 0.02
+  B 2 vs one 6: LIAR 0.49, two 2s 0.21, two 1s 0.15
+  B 5 vs one 5: two 5s 0.95, two 1s 0.02, one 6 0.01
+Iter 40 | 0.2 min | value(A) = -0.063 | max Δ = 0.247
+  A opens w/1: one 1 0.56, one 3 0.16, one 4 0.10
+  A opens w/6: one 6 0.78, one 2 0.20, one 3 0.01
+  B 2 vs one 6: LIAR 0.61, two 2s 0.15, two 1s 0.11
+  B 5 vs one 5: two 5s 0.96, two 1s 0.02, one 6 0.01
+Iter 50 | 0.2 min | value(A) = -0.073 | max Δ = 0.150
+  A opens w/1: one 1 0.64, one 3 0.13, one 4 0.08
+  A opens w/6: one 6 0.82, one 2 0.16, one 3 0.01
+  B 2 vs one 6: LIAR 0.69, two 2s 0.12, two 1s 0.09
+  B 5 vs one 5: two 5s 0.97, two 1s 0.01, one 6 0.01
+Iter 60 | 0.3 min | value(A) = -0.081 | max Δ = 0.873
+  A opens w/1: one 1 0.67, one 3 0.14, one 4 0.07
+  A opens w/6: one 6 0.82, one 2 0.13, one 1 0.03
+  B 2 vs one 6: LIAR 0.74, two 2s 0.10, two 1s 0.07
+  B 5 vs one 5: two 5s 0.97, two 1s 0.01, one 6 0.00
+Iter 70 | 0.3 min | value(A) = -0.089 | max Δ = 0.141
+  A opens w/1: one 1 0.68, one 3 0.16, one 4 0.06
+  A opens w/6: one 6 0.82, one 2 0.12, one 1 0.05
+  B 2 vs one 6: LIAR 0.78, two 2s 0.09, two 1s 0.06
+  B 5 vs one 5: two 5s 0.98, two 1s 0.01, one 6 0.00
+Iter 80 | 0.3 min | value(A) = -0.093 | max Δ = 0.096
+  A opens w/1: one 1 0.72, one 3 0.14, one 4 0.05
+  A opens w/6: one 6 0.84, one 2 0.11, one 1 0.05
+  B 2 vs one 6: LIAR 0.81, two 2s 0.08, two 1s 0.05
+  B 5 vs one 5: two 5s 0.98, two 1s 0.01, one 6 0.00
+Iter 90 | 0.4 min | value(A) = -0.096 | max Δ = 0.070
+  A opens w/1: one 1 0.75, one 3 0.12, one 4 0.04
+  A opens w/6: one 6 0.84, one 2 0.11, one 1 0.04
+  B 2 vs one 6: LIAR 0.83, two 2s 0.07, two 1s 0.05
+  B 5 vs one 5: two 5s 0.98, two 1s 0.01, one 6 0.00
+Iter 100 | 0.4 min | value(A) = -0.098 | max Δ = 0.053
+  A opens w/1: one 1 0.77, one 3 0.11, one 4 0.04
+  A opens w/6: one 6 0.84, one 2 0.12, one 1 0.04
+  B 2 vs one 6: LIAR 0.85, two 2s 0.06, two 1s 0.04
+  B 5 vs one 5: two 5s 0.98, two 1s 0.01, one 6 0.00
+Iter 110 | 0.5 min | value(A) = -0.100 | max Δ = 0.042
+  A opens w/1: one 1 0.79, one 3 0.10, one 4 0.04
+  A opens w/6: one 6 0.83, one 2 0.13, one 1 0.03
+  B 2 vs one 6: LIAR 0.86, two 2s 0.06, two 1s 0.04
+  B 5 vs one 5: two 5s 0.99, two 1s 0.01, one 6 0.00
+Iter 120 | 0.5 min | value(A) = -0.102 | max Δ = 0.034
+  A opens w/1: one 1 0.81, one 3 0.09, one 4 0.03
+  A opens w/6: one 6 0.83, one 2 0.13, one 1 0.03
+  B 2 vs one 6: LIAR 0.87, two 2s 0.05, two 1s 0.04
+  B 5 vs one 5: two 5s 0.99, two 1s 0.01, one 6 0.00
+Iter 130 | 0.6 min | value(A) = -0.103 | max Δ = 0.056
+  A opens w/1: one 1 0.83, one 3 0.09, one 4 0.03
+  A opens w/6: one 6 0.82, one 2 0.14, one 1 0.03
+  B 2 vs one 6: LIAR 0.88, two 2s 0.05, two 1s 0.03
+  B 5 vs one 5: two 5s 0.99, two 1s 0.01, one 6 0.00
+Iter 140 | 0.6 min | value(A) = -0.104 | max Δ = 0.064
+  A opens w/1: one 1 0.84, one 3 0.08, one 4 0.03
+  A opens w/6: one 6 0.81, one 2 0.15, one 1 0.04
+  B 2 vs one 6: LIAR 0.89, two 2s 0.04, two 1s 0.03
+  B 5 vs one 5: two 5s 0.99, two 1s 0.00, one 6 0.00
+Iter 150 | 0.7 min | value(A) = -0.105 | max Δ = 0.041
+  A opens w/1: one 1 0.85, one 3 0.07, one 4 0.03
+  A opens w/6: one 6 0.80, one 2 0.15, one 1 0.04
+  B 2 vs one 6: LIAR 0.90, two 2s 0.04, two 1s 0.03
+  B 5 vs one 5: two 5s 0.99, two 1s 0.00, one 6 0.00
+Iter 160 | 0.7 min | value(A) = -0.106 | max Δ = 0.027
+  A opens w/1: one 1 0.86, one 3 0.07, one 4 0.02
+  A opens w/6: one 6 0.79, one 2 0.16, one 1 0.05
+  B 2 vs one 6: LIAR 0.90, two 2s 0.04, two 1s 0.03
+  B 5 vs one 5: two 5s 0.99, two 1s 0.00, one 6 0.00
+Iter 170 | 0.7 min | value(A) = -0.107 | max Δ = 0.019
+  A opens w/1: one 1 0.87, one 3 0.07, one 4 0.02
+  A opens w/6: one 6 0.78, one 2 0.16, one 1 0.06
+  B 2 vs one 6: LIAR 0.91, two 2s 0.04, two 1s 0.03
+  B 5 vs one 5: two 5s 0.99, two 1s 0.00, one 6 0.00
+Iter 180 | 0.8 min | value(A) = -0.108 | max Δ = 0.014
+  A opens w/1: one 1 0.87, one 3 0.06, one 4 0.02
+  A opens w/6: one 6 0.76, one 2 0.17, one 1 0.06
+  B 2 vs one 6: LIAR 0.91, two 2s 0.03, two 1s 0.02
+  B 5 vs one 5: two 5s 0.99, two 1s 0.00, one 6 0.00
+Iter 190 | 0.8 min | value(A) = -0.108 | max Δ = 0.019
+  A opens w/1: one 1 0.88, one 3 0.06, one 4 0.02
+  A opens w/6: one 6 0.75, one 2 0.17, one 1 0.07
+  B 2 vs one 6: LIAR 0.92, two 2s 0.03, two 1s 0.02
+  B 5 vs one 5: two 5s 0.99, two 1s 0.00, one 6 0.00
+Iter 200 | 0.9 min | value(A) = -0.109 | max Δ = 0.032
+  A opens w/1: one 1 0.89, one 3 0.06, one 4 0.02
+  A opens w/6: one 6 0.74, one 2 0.18, one 1 0.08
+  B 2 vs one 6: LIAR 0.92, two 2s 0.03, two 1s 0.02
+  B 5 vs one 5: two 5s 0.99, two 1s 0.00, one 6 0.00
